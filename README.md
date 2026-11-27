@@ -14,3 +14,42 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Worakrit 👋
+
+### Computer Engineer | AI Developer | Software Engineer
+
+I build AI-powered tools, software, and systems designed to solve real-world problems.
+
+I'm interested in turning ideas into practical solutions through engineering, automation, and intelligent software.
+
+### About Me
+
+- Computer Engineer passionate about AI and software development.
+- Building practical AI-powered tools and applications.
+- Interested in system architecture, automation, and developer tools.
+- Focused on creating software that works beyond just a proof of concept.
+- Always learning, experimenting, and building.
+
+### Tech Interests
+
+- Artificial Intelligence & LLMs
+- AI Agents & Automation
+- Software Engineering
+- Backend & System Architecture
+- Developer Tools
+- Open Source
+
+### Philosophy
+
+> Build things that solve real problems.
+>
+> Experiment, learn, improve, and ship.
+
+### Connect
+
+- GitHub: [@worrrrrr](https://github.com/worrrrrr)
+
+---
+
+*Building useful things, one commit at a time.*

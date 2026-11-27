@@ -1,55 +1,48 @@
-## Hi there 👋
+# Worakrit Soontornthamniti
 
-<!--
-**worrrrrr/worrrrrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineer · AI & Software Engineer · Independent Builder**
 
-Here are some ideas to get you started:
+I design and build software systems, AI-powered tools, and developer workflows. My focus is turning technical ideas into useful products — with an emphasis on practical engineering, clear architecture, and things that can actually be run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-# Hi, I'm Worakrit 👋
-
-### Computer Engineer | AI Developer | Software Engineer
-
-I build AI-powered tools, software, and systems designed to solve real-world problems.
-
-I'm interested in turning ideas into practical solutions through engineering, automation, and intelligent software.
-
-### About Me
-
-- Computer Engineer passionate about AI and software development.
-- Building practical AI-powered tools and applications.
-- Interested in system architecture, automation, and developer tools.
-- Focused on creating software that works beyond just a proof of concept.
-- Always learning, experimenting, and building.
-
-### Tech Interests
-
-- Artificial Intelligence & LLMs
-- AI Agents & Automation
-- Software Engineering
-- Backend & System Architecture
-- Developer Tools
-- Open Source
-
-### Philosophy
-
-> Build things that solve real problems.
->
-> Experiment, learn, improve, and ship.
-
-### Connect
-
-- GitHub: [@worrrrrr](https://github.com/worrrrrr)
+[Website](https://worrrrrr.github.io) · [GitHub](https://github.com/worrrrrr)
 
 ---
 
-*Building useful things, one commit at a time.*
+## What I work on
+
+- **Applied AI** — LLM applications, AI agents, model providers, and tool integration.
+- **Software engineering** — full-stack applications, backend systems, and system architecture.
+- **Automation & developer tools** — reducing repetitive work and improving development workflows.
+- **Experimentation** — testing ideas, learning from implementation, and shipping working software.
+
+## Featured project
+
+### [Wor](https://github.com/worrrrrr/wor)
+A local-first AI workspace for chat, agents, projects, and model providers.
+
+Built with SvelteKit, Svelte 5, TypeScript, Tailwind CSS 4, Bun, SQLite, and the Vercel AI SDK. Supports local Ollama models as well as cloud and OpenAI-compatible providers.
+
+## Technologies
+
+**Languages & runtime**  
+TypeScript · JavaScript · Bun
+
+**Frontend & application**  
+SvelteKit · Svelte 5 · Tailwind CSS
+
+**AI & models**  
+LLM applications · AI agents · Ollama · Vercel AI SDK · OpenAI-compatible APIs
+
+**Data & backend**  
+SQLite · Drizzle ORM · REST APIs
+
+## Engineering principles
+
+- Build for real use, not just demos.
+- Prefer simple systems with clear boundaries.
+- Understand the failure modes, not only the happy path.
+- Iterate through experiments, evidence, and implementation.
+
+---
+
+*Make it work. Understand why. Make it better.*
